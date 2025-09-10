@@ -36,3 +36,11 @@ const teamMembers = [
     img: "img/female3.png"
   }
 ];
+
+let cards = "";
+
+for (let index = 0; index < teamMembers.length; index++) {
+  const membri = teamMembers[index];
+  console.log(membri);
+  
+}
