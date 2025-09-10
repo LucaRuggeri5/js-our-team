@@ -43,13 +43,12 @@ let cards = "";
 
 for (let index = 0; index < teamMembers.length; index++) {
   const membri = teamMembers[index];
-  console.log(membri);
+  console.table(membri);
 
   cards += `
-
-    <div class="card mb-3" style="width: 18rem;">
+    <div class="card mb-3 col-4" style="width: 18rem;">
       <img src="${membri.img}" class="card-img-left" alt="${membri.name}" />
-      <div class="card-body">
+      <div class="card-body text-bg-dark">
         <h5 class="card-title">${membri.name}</h5>
         <p class="card-text">${membri.role}</p>
         <a href="#">${membri.email}</a>
