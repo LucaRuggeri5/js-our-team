@@ -37,10 +37,25 @@ const teamMembers = [
   }
 ];
 
+const cardContainer = document.querySelector(".team-container");
+
 let cards = "";
 
 for (let index = 0; index < teamMembers.length; index++) {
   const membri = teamMembers[index];
   console.log(membri);
-  
+
+  cards += `
+
+    <div class="card mb-3" style="width: 18rem;">
+      <img src="${membri.img}" class="card-img-left" alt="${membri.name}" />
+      <div class="card-body">
+        <h5 class="card-title">${membri.name}</h5>
+        <p class="card-text">${membri.role}</p>
+        <a href="#">${membri.email}</a>
+      </div>
+    </div> `;
+
 }
+
+cardContainer.innerHTML = cards;
